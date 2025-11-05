@@ -1,0 +1,28 @@
+
+.header{
+    padding: 44px 0;
+    
+    &__nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    &__link{
+        color: #83888F;
+        font-family: Barlow;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 15px; /* 125% */
+        letter-spacing: 0.923px;
+        text-transform: uppercase;
+        transition: color 0.3s ease;
+
+        &:hover{
+            color: #333D4B;
+        }
+    }
+}
+
+/* header-mobile*/
